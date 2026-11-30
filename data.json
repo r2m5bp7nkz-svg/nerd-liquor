@@ -1,5 +1,5 @@
 {
- "updated": "Nov 23, 2026",
+ "updated": "Nov 30, 2026",
  "source": "nerd-liquor-master-list.md",
  "items": [
   {
@@ -122,7 +122,7 @@
    "type": "Single malt Scotch (Speyside)",
    "type_full": "Single malt Scotch (Speyside)",
    "type_cat": "Scotch",
-   "price": "$141.99",
+   "price": "$98.99",
    "url": "https://flaviar.com/products/game-of-thrones-six-kingdoms-mortlach-15-year-old-750",
    "seller": "flaviar.com",
    "region": "US",
@@ -133,7 +133,7 @@
    "verdict": "Cheapest elsewhere: $114.99 at Potomac Wines, DC; this listing is $27 more.",
    "verdict_class": "warn",
    "verdict_label": "Cheaper elsewhere",
-   "price_current": "$141.99",
+   "price_current": "$98.99",
    "price_msrp": "$150 (2019 US SRP)",
    "price_lowest": "$114.99",
    "size": "750ml · 46% ABV",
@@ -150,7 +150,7 @@
    "type": "Single malt Scotch (Islay)",
    "type_full": "Single malt Scotch (Islay)",
    "type_cat": "Scotch",
-   "price": "$111.99 (only variant in stock Nov 9; earlier $90.99-$240.99 by state)",
+   "price": "$52.99 (only variant in stock Nov 9; earlier $90.99-$240.99 by state)",
    "url": "https://flaviar.com/products/game-of-thrones-house-lannister-lagavulin-9-year-old-750",
    "seller": "flaviar.com",
    "region": "US",
@@ -161,7 +161,7 @@
    "verdict": "Cheapest elsewhere: $71.99 at K&W Liquors, NY (ships within NY only); this listing starts $19 more.",
    "verdict_class": "warn",
    "verdict_label": "Cheaper elsewhere",
-   "price_current": "$111.99 (only variant in stock Nov 9; earlier $90.99-$240.99 by state)",
+   "price_current": "$52.99 (only variant in stock Nov 9; earlier $90.99-$240.99 by state)",
    "price_msrp": "$64.99 (2018 US SRP)",
    "price_lowest": "$71.99",
    "size": "750ml · 46% ABV",
@@ -971,7 +971,7 @@
    "bottle": "Lagavulin 9",
    "listed": true,
    "item": "GoT Lagavulin 9 House Lannister",
-   "price": "$111.99 (only variant in stock Nov 9; earlier $90.99-$240.99 by state)",
+   "price": "$52.99 (only variant in stock Nov 9; earlier $90.99-$240.99 by state)",
    "url": "https://flaviar.com/products/game-of-thrones-house-lannister-lagavulin-9-year-old-750"
   },
   {
@@ -1034,7 +1034,7 @@
    "bottle": "Mortlach 15 \"Six Kingdoms\" (9th & final release, 2019)",
    "listed": true,
    "item": "GoT Mortlach 15 Six Kingdoms",
-   "price": "$141.99",
+   "price": "$98.99",
    "url": "https://flaviar.com/products/game-of-thrones-six-kingdoms-mortlach-15-year-old-750"
   },
   {
