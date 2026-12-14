@@ -1,5 +1,5 @@
 {
- "updated": "Dec 7, 2026",
+ "updated": "Dec 14, 2026",
  "source": "nerd-liquor-master-list.md",
  "items": [
   {
@@ -197,34 +197,6 @@
    "lowest_url": "https://www.kandwliquor.com/spirits/Game-of-Thrones-Dalwhinnie-House-Stark-Winter-s-Frost-Limited-Edition-Single-Malt-Scotch-w9082228t1",
    "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
    "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Stark"
-  },
-  {
-   "name": "GoT Talisker Select Reserve House Greyjoy",
-   "new": "Oct 18",
-   "status": "Available now",
-   "franchise": "Game of Thrones",
-   "type": "Single malt Scotch (Isle of Skye)",
-   "type_full": "Single malt Scotch (Isle of Skye)",
-   "type_cat": "Scotch",
-   "price": "$129.96",
-   "url": "https://www.highendliquor.com/products/talisker-game-of-thrones-house-greyjoy-select-reserve-single-malt-scotch-whisky-750ml",
-   "seller": "highendliquor.com",
-   "region": "US",
-   "got_tag": "GoT 2018 House Collection: House Greyjoy",
-   "house": "Greyjoy",
-   "notes": "US (CA), \"In stock and ready to ship\" | Other options: UK Robertsons of Pitlochry GBP 79, 1 in stock, consignment (https://robertsonsofpitlochry.com/product/talisker-distillery-game-of-thrones-house-greyjoy-45-8-abv-70cl/). Flaviar shows no available state variant; DJC is backorder only.",
-   "price_check": "A1 Wine & Spirit (Arnold, MO) lists $69.99 but shows no stock, so not counted. RMW lists GBP 51.95 and MoM GBP 79.99 (stock not verified).",
-   "verdict": "This is the lowest in-stock US price we found. UK: GBP 79 at Robertsons of Pitlochry.",
-   "verdict_class": "good",
-   "verdict_label": "Best price",
-   "price_current": "$129.96",
-   "price_msrp": "$44.99 (2018 US SRP)",
-   "price_lowest": "$129.96",
-   "size": "750ml · 45.8% ABV",
-   "lowest_store": "High End Liquor (this listing)",
-   "lowest_url": "https://www.highendliquor.com/products/talisker-game-of-thrones-house-greyjoy-select-reserve-single-malt-scotch-whisky-750ml",
-   "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
-   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Greyjoy"
   },
   {
    "name": "GoT Cardhu Gold Reserve House Targaryen",
@@ -731,6 +703,34 @@
    "series_full": "THE GHOST IN THE SHELL (2026 anime) official collab"
   },
   {
+   "name": "GoT Talisker Select Reserve House Greyjoy",
+   "new": "Oct 18",
+   "status": "Watching",
+   "franchise": "Game of Thrones",
+   "type": "Single malt Scotch (Isle of Skye)",
+   "type_full": "Single malt Scotch (Isle of Skye)",
+   "type_cat": "Scotch",
+   "price": "$129.96 (last price)",
+   "url": "https://www.highendliquor.com/products/talisker-game-of-thrones-house-greyjoy-select-reserve-single-malt-scotch-whisky-750ml",
+   "seller": "highendliquor.com",
+   "region": "US",
+   "got_tag": "GoT 2018 House Collection: House Greyjoy",
+   "house": "Greyjoy",
+   "notes": "SOLD OUT at High End Liquor Dec 14 (\"Sold out for now\"); moved from Available | Other options: UK Robertsons of Pitlochry GBP 79, 1 in stock, consignment (https://robertsonsofpitlochry.com/product/talisker-distillery-game-of-thrones-house-greyjoy-45-8-abv-70cl/). Flaviar shows no available state variant; DJC is backorder only.",
+   "price_check": "A1 Wine & Spirit (Arnold, MO) lists $69.99 but shows no stock, so not counted. RMW lists GBP 51.95 and MoM GBP 79.99 (stock not verified).",
+   "verdict": "This is the lowest in-stock US price we found. UK: GBP 79 at Robertsons of Pitlochry.",
+   "verdict_class": "good",
+   "verdict_label": "Best price",
+   "price_current": "$129.96 (last price)",
+   "price_msrp": "$44.99 (2018 US SRP)",
+   "price_lowest": "$129.96",
+   "size": "750ml · 45.8% ABV",
+   "lowest_store": "High End Liquor (this listing)",
+   "lowest_url": "https://www.highendliquor.com/products/talisker-game-of-thrones-house-greyjoy-select-reserve-single-malt-scotch-whisky-750ml",
+   "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
+   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Greyjoy"
+  },
+  {
    "name": "GoT Kyro Whisky of Fire",
    "new": "",
    "status": "Watching",
@@ -980,7 +980,7 @@
    "bottle": "Talisker Select Reserve",
    "listed": true,
    "item": "GoT Talisker Select Reserve House Greyjoy",
-   "price": "$129.96",
+   "price": "$129.96 (last price)",
    "url": "https://www.highendliquor.com/products/talisker-game-of-thrones-house-greyjoy-select-reserve-single-malt-scotch-whisky-750ml"
   },
   {
