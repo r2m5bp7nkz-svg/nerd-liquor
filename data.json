@@ -1,6 +1,16 @@
 {
  "updated": "Dec 28, 2026",
  "source": "nerd-liquor-master-list.md",
+ "fx": {
+  "source": "open.er-api.com",
+  "status": "live",
+  "date": "Dec 28, 2026",
+  "rates": {
+   "GBP": 1.277412,
+   "JPY": 0.006151
+  },
+  "note": "Prices listed by stores in other currencies are converted to US dollars at the exchange rate of Dec 28, 2026. Converted prices (marked ≈) exclude international shipping, import duties and card foreign-exchange fees."
+ },
  "items": [
   {
    "name": "LOTR Ringbearer Single Malt (Pokeno)",
@@ -17,7 +27,7 @@
    "got_tag": "",
    "house": "",
    "notes": "CA seller, Shopify available true Nov 5; Syzygy also has US preorder at same price, ships Dec (https://syzygyforge.com/the-lord-of-the-rings-ringbearer/)",
-   "price_check": "at US launch price ($109.99, the price in Whiskey Wash's US launch report); no lower US seller found. UK preorder is GBP 89.99 (pokenowhisky.co.uk, ships Dec-Jan); NZ RRP is NZ$229.",
+   "price_check": "at US launch price ($109.99, the price in Whiskey Wash's US launch report); no lower US seller found. UK preorder is ≈ $115 (pokenowhisky.co.uk, ships Dec-Jan); NZ RRP is ≈ $123.",
    "verdict": "This is the lowest US price we found (Syzygy Forge preorder is also $109.99).",
    "verdict_class": "good",
    "verdict_label": "Best price",
@@ -28,7 +38,10 @@
    "lowest_store": "Mission Trails Wine & Spirits (this listing)",
    "lowest_url": "https://missiontrailswineandspirits.com/products/pokeno-the-lord-of-the-rings-ringbearer-single-malt-whisky-700ml",
    "series": "Syzygy Forge Lord of the Rings line",
-   "series_full": "Syzygy Forge Lord of the Rings line - 25th Anniversary Collector's Edition"
+   "series_full": "Syzygy Forge Lord of the Rings line - 25th Anniversary Collector's Edition",
+   "converted_fields": [
+    "price_check"
+   ]
   },
   {
    "name": "GoT Johnnie Walker White Walker",
@@ -73,7 +86,7 @@
    "got_tag": "GoT collection add-on: 9th/final release (2019)",
    "house": "Add-on",
    "notes": "only 1 state variant available ($141.99)",
-   "price_check": "Potomac Wines (DC) $114.99 In Stock; Mel & Rose $124.99; High End Liquor $199.96; UK RMW GBP 116.95. (A1 Liquor excluded.)",
+   "price_check": "Potomac Wines (DC) $114.99 In Stock; Mel & Rose $124.99; High End Liquor $199.96; UK RMW ≈ $149. (A1 Liquor excluded.)",
    "verdict": "Cheapest elsewhere: $114.99 at Potomac Wines, DC; this listing is $27 more.",
    "verdict_class": "warn",
    "verdict_label": "Cheaper elsewhere",
@@ -84,7 +97,10 @@
    "lowest_store": "Potomac Wines (DC)",
    "lowest_url": "https://potomacwines.com/en-gb/product/mortlach-game-of-thrones-six-kingdoms-15-year-old-single-malt-scotch-whisky-750ml",
    "series": "Game of Thrones Collection",
-   "series_full": "Game of Thrones Collection - add-on (9th and final release, 2019)"
+   "series_full": "Game of Thrones Collection - add-on (9th and final release, 2019)",
+   "converted_fields": [
+    "price_check"
+   ]
   },
   {
    "name": "GoT Lagavulin 9 House Lannister",
@@ -101,7 +117,7 @@
    "got_tag": "GoT 2018 House Collection: House Lannister",
    "house": "Lannister",
    "notes": "state-dependent; Dec 28 only the $111.99 variant is available (the $55.99 variant is no longer available)",
-   "price_check": "K&W Liquors (NY) $71.99 (1 in stock; K&W ships within NY State only); Arthur Cantina $79.99 and Keg N Bottle $79.99 (both available); High End Liquor $99.96; UK RMW GBP 70.95.",
+   "price_check": "K&W Liquors (NY) $71.99 (1 in stock; K&W ships within NY State only); Arthur Cantina $79.99 and Keg N Bottle $79.99 (both available); High End Liquor $99.96; UK RMW ≈ $91.",
    "verdict": "Cheapest elsewhere: $71.99 at K&W Liquors, NY (ships within NY only); this listing starts $19 more.",
    "verdict_class": "warn",
    "verdict_label": "Cheaper elsewhere",
@@ -112,7 +128,10 @@
    "lowest_store": "K&W Liquors (Franklin Square, NY)",
    "lowest_url": "https://www.kandwliquor.com/spirits/Lagavulin-Game-of-Thrones-House-Lannister-9-Year-Old-Scotch-Whisky-w22484992k",
    "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
-   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Lannister"
+   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Lannister",
+   "converted_fields": [
+    "price_check"
+   ]
   },
   {
    "name": "GoT Oban Night's Watch",
@@ -122,25 +141,33 @@
    "type": "Single malt Scotch (Highland)",
    "type_full": "Single malt Scotch (Highland)",
    "type_cat": "Scotch",
-   "price": "GBP 74.99",
+   "price": "≈ $96",
    "url": "https://lochsofwhisky.com/oban-bay-reserve-game-of-thrones-the-nights-watch",
    "seller": "lochsofwhisky.com",
    "region": "Non-US",
    "got_tag": "GoT 2018 House Collection: Night's Watch",
    "house": "Night's Watch",
    "notes": "UK, Lochs of Whisky In stock (5), Add to Basket, Dec 28. Previous seller Glenbotal is sold out (\"OUT OF STOCK ... This bottle has sold\"), so the link was switched Dec 28.",
-   "price_check": "The Whisky Exchange GBP 68.95 InStock as of Oct 18 (site blocked our check Oct 19); Lochs of Whisky GBP 74.98 with add-to-cart (Oct 19). Glenbotal re-checked Oct 26: InStock, GBP 99; RMW GBP 71.95; US: Wooden Cork $149.99 (sold out). (A1 Liquor excluded.)",
-   "verdict": "Cheapest elsewhere: GBP 68.95 at The Whisky Exchange (UK); this listing is GBP 30 more. No reputable in-stock US seller found.",
+   "price_check": "The Whisky Exchange ≈ $88 InStock as of Oct 18 (site blocked our check Oct 19); Lochs of Whisky ≈ $96 with add-to-cart (Oct 19). Glenbotal re-checked Oct 26: InStock, ≈ $126; RMW ≈ $92; US: Wooden Cork $149.99 (sold out). (A1 Liquor excluded.)",
+   "verdict": "Cheapest elsewhere: ≈ $88 at The Whisky Exchange (UK); this listing is ≈ $38 more. No reputable in-stock US seller found.",
    "verdict_class": "warn",
    "verdict_label": "Cheaper elsewhere",
-   "price_current": "GBP 74.99",
+   "price_current": "≈ $96",
    "price_msrp": "$62.99 (2018 US SRP)",
-   "price_lowest": "GBP 68.95",
+   "price_lowest": "≈ $88",
    "size": "70cl (700ml) · 43% ABV",
    "lowest_store": "The Whisky Exchange (UK)",
    "lowest_url": "https://www.thewhiskyexchange.com/p/47811/oban-bay-reserve-game-of-thrones-nights-watch",
    "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
-   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - The Night's Watch"
+   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - The Night's Watch",
+   "store_price_current": "GBP 74.99",
+   "converted_fields": [
+    "price",
+    "price_current",
+    "price_lowest",
+    "price_check",
+    "verdict"
+   ]
   },
   {
    "name": "GoT Singleton House Tully",
@@ -150,25 +177,33 @@
    "type": "Single malt Scotch (Speyside)",
    "type_full": "Single malt Scotch (Speyside)",
    "type_cat": "Scotch",
-   "price": "GBP 79.99",
+   "price": "≈ $102",
    "url": "https://lochsofwhisky.com/singleton-glendullan-game-of-thrones-house-tully",
    "seller": "lochsofwhisky.com",
    "region": "Non-US",
    "got_tag": "GoT 2018 House Collection: House Tully",
    "house": "Tully",
-   "notes": "UK, In stock (3), Add to Basket, Dec 28; was GBP 74.99",
-   "price_check": "UK HTFW GBP 74.95 (in stock). US: Arthur Cantina $39.99 available; Willow Spirits (Staten Island) $41.99.",
-   "verdict": "Cheapest elsewhere: $39.99 at Arthur Cantina (US). In the UK this listing is the lowest (next: GBP 74.95 at HTFW).",
+   "notes": "UK, In stock (3), Add to Basket, Dec 28; was ≈ $96",
+   "price_check": "UK HTFW ≈ $96 (in stock). US: Arthur Cantina $39.99 available; Willow Spirits (Staten Island) $41.99.",
+   "verdict": "Cheapest elsewhere: $39.99 at Arthur Cantina (US). In the UK this listing is the lowest (next: ≈ $96 at HTFW).",
    "verdict_class": "warn",
    "verdict_label": "Cheaper elsewhere",
-   "price_current": "GBP 79.99",
+   "price_current": "≈ $102",
    "price_msrp": "$29.99 (2018 US SRP)",
    "price_lowest": "$39.99",
    "size": "70cl (700ml) · 40% ABV",
    "lowest_store": "Arthur Cantina (US)",
    "lowest_url": "https://arthurcantina.com/products/house-tully-singleton-of-glendullan-750ml",
    "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
-   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Tully"
+   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Tully",
+   "store_price_current": "GBP 79.99",
+   "converted_fields": [
+    "price",
+    "price_current",
+    "notes",
+    "price_check",
+    "verdict"
+   ]
   },
   {
    "name": "GoT Dalwhinnie Winter's Frost House Stark",
@@ -184,7 +219,7 @@
    "region": "US",
    "got_tag": "GoT 2018 House Collection: House Stark",
    "house": "Stark",
-   "notes": "US (Hemet, CA; ships to most states), \"In stock and ready to ship\" | Other options: K&W Liquors (Franklin Square, NY) $46.99, 1 in stock with add-to-cart (re-checked Oct 18; K&W ships within NY State only) (https://www.kandwliquor.com/spirits/Game-of-Thrones-Dalwhinnie-House-Stark-Winter-s-Frost-Limited-Edition-Single-Malt-Scotch-w9082228t1). UK: Robertsons of Pitlochry GBP 79, 1 in stock, consignment (https://robertsonsofpitlochry.com/product/dalwhinnie-distillery-game-of-thrones-house-stark-43-abv-700ml/); DJC Trading GBP 110, 1 left.",
+   "notes": "US (Hemet, CA; ships to most states), \"In stock and ready to ship\" | Other options: K&W Liquors (Franklin Square, NY) $46.99, 1 in stock with add-to-cart (re-checked Oct 18; K&W ships within NY State only) (https://www.kandwliquor.com/spirits/Game-of-Thrones-Dalwhinnie-House-Stark-Winter-s-Frost-Limited-Edition-Single-Malt-Scotch-w9082228t1). UK: Robertsons of Pitlochry ≈ $101, 1 in stock, consignment (https://robertsonsofpitlochry.com/product/dalwhinnie-distillery-game-of-thrones-house-stark-43-abv-700ml/); DJC Trading ≈ $141, 1 left.",
    "price_check": "Wooden Cork's last price was $49.99 (sold out).",
    "verdict": "Cheapest elsewhere: $46.99 at K&W Liquors, NY (1 in stock, ships within NY only); this listing is $93 more.",
    "verdict_class": "warn",
@@ -196,7 +231,10 @@
    "lowest_store": "K&W Liquors (Franklin Square, NY)",
    "lowest_url": "https://www.kandwliquor.com/spirits/Game-of-Thrones-Dalwhinnie-House-Stark-Winter-s-Frost-Limited-Edition-Single-Malt-Scotch-w9082228t1",
    "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
-   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Stark"
+   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Stark",
+   "converted_fields": [
+    "notes"
+   ]
   },
   {
    "name": "GoT Cardhu Gold Reserve House Targaryen",
@@ -212,8 +250,8 @@
    "region": "US",
    "got_tag": "GoT 2018 House Collection: House Targaryen",
    "house": "Targaryen",
-   "notes": "US (CA), \"In stock and ready to ship\" (re-checked Nov 5; still $79.96). Main link switched Oct 19 from A1 Liquor ($59.99, InStock) because A1 shows fake-looking \"X purchased 5 minutes ago\" popups and is not treated as a trusted seller — left on High End per Emil | Other options: K&W Liquors (Franklin Square, NY) $47.99, 1 in stock with add-to-cart (found Oct 19; K&W ships within NY State only) (https://www.kandwliquor.com/spirits/Cardhu-Game-of-Thrones-House-Targaryen-Gold-Reserve-w3862853ij). UK: DJC Trading GBP 64, 3 left (https://djctrading.co.uk/product/game-of-thrones-gold-reserve-house-targaryen/).",
-   "price_check": "K&W Liquors $47.99 (1 in stock, Oct 19); RMW GBP 53.95 (stock not verified). A1 Liquor ($59.99) excluded as suspicious.",
+   "notes": "US (CA), \"In stock and ready to ship\" (re-checked Nov 5; still $79.96). Main link switched Oct 19 from A1 Liquor ($59.99, InStock) because A1 shows fake-looking \"X purchased 5 minutes ago\" popups and is not treated as a trusted seller — left on High End per Emil | Other options: K&W Liquors (Franklin Square, NY) $47.99, 1 in stock with add-to-cart (found Oct 19; K&W ships within NY State only) (https://www.kandwliquor.com/spirits/Cardhu-Game-of-Thrones-House-Targaryen-Gold-Reserve-w3862853ij). UK: DJC Trading ≈ $82, 3 left (https://djctrading.co.uk/product/game-of-thrones-gold-reserve-house-targaryen/).",
+   "price_check": "K&W Liquors $47.99 (1 in stock, Oct 19); RMW ≈ $69 (stock not verified). A1 Liquor ($59.99) excluded as suspicious.",
    "verdict": "Cheapest elsewhere: $47.99 at K&W Liquors, NY (1 in stock, ships within NY only); this listing is $32 more.",
    "verdict_class": "warn",
    "verdict_label": "Cheaper elsewhere",
@@ -224,7 +262,11 @@
    "lowest_store": "K&W Liquors (Franklin Square, NY)",
    "lowest_url": "https://www.kandwliquor.com/spirits/Cardhu-Game-of-Thrones-House-Targaryen-Gold-Reserve-w3862853ij",
    "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
-   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Targaryen"
+   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Targaryen",
+   "converted_fields": [
+    "notes",
+    "price_check"
+   ]
   },
   {
    "name": "GoT Royal Lochnagar 12 House Baratheon",
@@ -240,9 +282,9 @@
    "region": "US",
    "got_tag": "GoT 2018 House Collection: House Baratheon",
    "house": "Baratheon",
-   "notes": "US (CA), InStock | Alt: Flask Fine Wines $199.97, 4 in stock (https://flaskfinewines.com/products/house-baratheon-royal-lochnagar-single-malt-12-year). UK: DJC Trading GBP 95, 2 left (https://djctrading.co.uk/product/game-of-thrones-lochnagar-12-year-old-house-baratheon/).",
+   "notes": "US (CA), InStock | Alt: Flask Fine Wines $199.97, 4 in stock (https://flaskfinewines.com/products/house-baratheon-royal-lochnagar-single-malt-12-year). UK: DJC Trading ≈ $121, 2 left (https://djctrading.co.uk/product/game-of-thrones-lochnagar-12-year-old-house-baratheon/).",
    "price_check": "Woods Wholesale $83.99 but not available. (A1 Liquor excluded.)",
-   "verdict": "This is the lowest US price we found; about $200 is the typical US price now (Flask Fine Wines: $199.97). UK: GBP 95 at DJC Trading.",
+   "verdict": "This is the lowest US price we found; about $200 is the typical US price now (Flask Fine Wines: $199.97). UK: ≈ $121 at DJC Trading.",
    "verdict_class": "good",
    "verdict_label": "Best price",
    "price_current": "$199.96",
@@ -252,7 +294,11 @@
    "lowest_store": "High End Liquor (this listing)",
    "lowest_url": "https://www.highendliquor.com/products/royal-lochnagar-game-of-thrones-house-baratheon-12-year-old-single-malt-scotch-whisky-750ml",
    "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
-   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Baratheon"
+   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Baratheon",
+   "converted_fields": [
+    "notes",
+    "verdict"
+   ]
   },
   {
    "name": "GoT Clynelish Reserve House Tyrell",
@@ -268,9 +314,9 @@
    "region": "US",
    "got_tag": "GoT 2018 House Collection: House Tyrell",
    "house": "Tyrell",
-   "notes": "US (CA), InStock | UK: DJC Trading GBP 59, 3 left (https://djctrading.co.uk/product/game-of-thrones-clynelish-reserve-house-tyrell/); HTFW GBP 69.95 in stock (https://www.htfw.com/clynelish-game-of-thrones-house-tyrell-single-malt-scotch-whisky).",
-   "price_check": "RMW GBP 51.95 (stock not verified).",
-   "verdict": "This is the lowest US price we found (next: $449.97 at Flask Fine Wines). UK: GBP 59 at DJC Trading.",
+   "notes": "US (CA), InStock | UK: DJC Trading ≈ $75, 3 left (https://djctrading.co.uk/product/game-of-thrones-clynelish-reserve-house-tyrell/); HTFW ≈ $89 in stock (https://www.htfw.com/clynelish-game-of-thrones-house-tyrell-single-malt-scotch-whisky).",
+   "price_check": "RMW ≈ $66 (stock not verified).",
+   "verdict": "This is the lowest US price we found (next: $449.97 at Flask Fine Wines). UK: ≈ $75 at DJC Trading.",
    "verdict_class": "good",
    "verdict_label": "Best price",
    "price_current": "$139.96",
@@ -280,7 +326,12 @@
    "lowest_store": "High End Liquor (this listing)",
    "lowest_url": "https://www.highendliquor.com/products/clynelish-game-of-thrones-house-tyrell-reserve-single-malt-scotch-whisky-750ml",
    "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
-   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Tyrell"
+   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Tyrell",
+   "converted_fields": [
+    "notes",
+    "price_check",
+    "verdict"
+   ]
   },
   {
    "name": "Star Trek Alpha Quadrant Reserve Bourbon",
@@ -598,25 +649,33 @@
    "type": "Single malt Scotch (Isle of Skye)",
    "type_full": "Single malt Scotch (Isle of Skye)",
    "type_cat": "Scotch",
-   "price": "GBP 104.99",
+   "price": "≈ $134",
    "url": "https://lochsofwhisky.com/talisker-select-reserve-game-of-thrones-house-greyjoy",
    "seller": "lochsofwhisky.com",
    "region": "Non-US",
    "got_tag": "GoT 2018 House Collection: House Greyjoy",
    "house": "Greyjoy",
-   "notes": "UK, Lochs of Whisky In stock (3), Add to Basket, Dec 28; moved from Watching. High End Liquor is still sold out ($129.96). | Other options: UK Robertsons of Pitlochry GBP 79, 1 in stock, consignment (https://robertsonsofpitlochry.com/product/talisker-distillery-game-of-thrones-house-greyjoy-45-8-abv-70cl/). Flaviar shows no available state variant; DJC is backorder only.",
-   "price_check": "A1 Wine & Spirit (Arnold, MO) lists $69.99 but shows no stock, so not counted. RMW lists GBP 51.95 and MoM GBP 79.99 (stock not verified).",
-   "verdict": "This is the lowest in-stock US price we found. UK: GBP 79 at Robertsons of Pitlochry.",
+   "notes": "UK, Lochs of Whisky In stock (3), Add to Basket, Dec 28; moved from Watching. High End Liquor is still sold out ($129.96). | Other options: UK Robertsons of Pitlochry ≈ $101, 1 in stock, consignment (https://robertsonsofpitlochry.com/product/talisker-distillery-game-of-thrones-house-greyjoy-45-8-abv-70cl/). Flaviar shows no available state variant; DJC is backorder only.",
+   "price_check": "A1 Wine & Spirit (Arnold, MO) lists $69.99 but shows no stock, so not counted. RMW lists ≈ $66 and MoM ≈ $102 (stock not verified).",
+   "verdict": "This is the lowest in-stock US price we found. UK: ≈ $101 at Robertsons of Pitlochry.",
    "verdict_class": "good",
    "verdict_label": "Best price",
-   "price_current": "GBP 104.99",
+   "price_current": "≈ $134",
    "price_msrp": "$44.99 (2018 US SRP)",
    "price_lowest": "$129.96",
    "size": "70cl (700ml) · 45.8% ABV",
    "lowest_store": "High End Liquor (this listing)",
    "lowest_url": "https://www.highendliquor.com/products/talisker-game-of-thrones-house-greyjoy-select-reserve-single-malt-scotch-whisky-750ml",
    "series": "Game of Thrones Single Malt Scotch Whisky Collection (2018)",
-   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Greyjoy"
+   "series_full": "Game of Thrones Single Malt Scotch Whisky Collection (2018) - House Greyjoy",
+   "store_price_current": "GBP 104.99",
+   "converted_fields": [
+    "price",
+    "price_current",
+    "notes",
+    "price_check",
+    "verdict"
+   ]
   },
   {
    "name": "Ghost in the Shell WHISKY MEW single malts",
@@ -624,27 +683,36 @@
    "status": "Available now",
    "franchise": "Ghost in the Shell",
    "type": "Single malt Scotch",
-   "type_full": "Single malt Scotch (Glen Grant 2009 JPY 23,100; Secret Speyside 1994 JPY 39,600)",
+   "type_full": "Single malt Scotch (Glen Grant 2009 ≈ $142; Secret Speyside 1994 ≈ $244)",
    "type_cat": "Scotch",
-   "price": "JPY 23,100",
+   "price": "≈ $142",
    "url": "https://whiskymew.jp/items/2026/gits/item-gits-A.html",
    "seller": "whiskymew.jp",
    "region": "Non-US",
    "got_tag": "",
    "house": "",
-   "notes": "Glen Grant 2009 is orderable Dec 28 (cart button open, JPY 23,100). Secret Speyside 1994 is still sold out. Moved from Watching. Japan-only; no overseas shipping.",
+   "notes": "Glen Grant 2009 is orderable Dec 28 (cart button open, ≈ $142). Secret Speyside 1994 is still sold out. Moved from Watching. Japan-only; no overseas shipping.",
    "price_check": "lottery closed Nov 3.",
    "verdict": "No other seller to compare (Japan-only lottery, now closed).",
    "verdict_class": "none",
    "verdict_label": "No comparison",
-   "price_current": "JPY 23,100",
-   "price_msrp": "JPY 23,100-39,600 (WHISKY MEW lottery price)",
+   "price_current": "≈ $142",
+   "price_msrp": "≈ $142–$244 (WHISKY MEW lottery price)",
    "price_lowest": "none",
    "size": "700ml each (Glen Grant 2009 53.8% · Secret Speyside 1994 49.2%)",
    "lowest_store": "",
    "lowest_url": "",
    "series": "WHISKY MEW x Ghost in the Shell",
-   "series_full": "WHISKY MEW x Ghost in the Shell"
+   "series_full": "WHISKY MEW x Ghost in the Shell",
+   "store_price_current": "JPY 23,100",
+   "store_price_msrp": "JPY 23,100-39,600",
+   "converted_fields": [
+    "price",
+    "price_current",
+    "price_msrp",
+    "notes",
+    "type_full"
+   ]
   },
   {
    "name": "Star Trek Captain's Table 2.0 10yr Bourbon, Barrel #2032",
@@ -710,25 +778,34 @@
    "type": "Single malt Scotch (Glenlossie 2015, 10 yr)",
    "type_full": "Single malt Scotch (Glenlossie 2015, 10 yr)",
    "type_cat": "Scotch",
-   "price": "JPY 16,500",
+   "price": "≈ $101",
    "url": "https://whiskymew.jp/items/2026/com-battlerV/item-com-battlerV.html",
    "seller": "whiskymew.jp",
    "region": "Non-US",
    "got_tag": "",
    "house": "",
-   "notes": "WHISKY MEW cart open Dec 28; store cart accepted it at JPY 16,500. Previously dropped Oct 18 after its lottery closed; now orderable again. Japan-only. Officially licensed (Toei).",
+   "notes": "WHISKY MEW cart open Dec 28; store cart accepted it at ≈ $101. Previously dropped Oct 18 after its lottery closed; now orderable again. Japan-only. Officially licensed (Toei).",
    "price_check": "official store only.",
    "verdict": "Sold only by WHISKY MEW.",
    "verdict_class": "none",
    "verdict_label": "No comparison",
-   "price_current": "JPY 16,500",
-   "price_msrp": "JPY 16,500 incl. tax (WHISKY MEW)",
-   "price_lowest": "JPY 16,500",
+   "price_current": "≈ $101",
+   "price_msrp": "≈ $101 incl. tax (WHISKY MEW)",
+   "price_lowest": "≈ $101",
    "size": "700ml · 52.6% ABV",
    "lowest_store": "WHISKY MEW (this listing)",
    "lowest_url": "",
    "series": "WHISKY MEW x Combattler V",
-   "series_full": "WHISKY MEW x Combattler V"
+   "series_full": "WHISKY MEW x Combattler V",
+   "store_price_current": "JPY 16,500",
+   "store_price_msrp": "JPY 16,500 incl. tax",
+   "converted_fields": [
+    "price",
+    "price_current",
+    "price_msrp",
+    "price_lowest",
+    "notes"
+   ]
   },
   {
    "name": "Innocent Rouge label Secret Islay 2009",
@@ -738,25 +815,34 @@
    "type": "Single malt Scotch (Secret Islay 2009, 14 yr)",
    "type_full": "Single malt Scotch (Secret Islay 2009, 14 yr)",
    "type_cat": "Scotch",
-   "price": "JPY 37,400",
+   "price": "≈ $230",
    "url": "https://whiskymew.jp/items/2026/innocent-rouge/item-innocent-rouge.html",
    "seller": "whiskymew.jp",
    "region": "Non-US",
    "got_tag": "",
    "house": "",
-   "notes": "WHISKY MEW cart open Dec 28; store cart accepted it at JPY 37,400. First-come sale from Jun 18. Japan-only. Officially licensed (Shueisha).",
+   "notes": "WHISKY MEW cart open Dec 28; store cart accepted it at ≈ $230. First-come sale from Jun 18. Japan-only. Officially licensed (Shueisha).",
    "price_check": "official store only.",
    "verdict": "Sold only by WHISKY MEW.",
    "verdict_class": "none",
    "verdict_label": "No comparison",
-   "price_current": "JPY 37,400",
-   "price_msrp": "JPY 37,400 incl. tax (WHISKY MEW)",
-   "price_lowest": "JPY 37,400",
+   "price_current": "≈ $230",
+   "price_msrp": "≈ $230 incl. tax (WHISKY MEW)",
+   "price_lowest": "≈ $230",
    "size": "700ml · 53% ABV",
    "lowest_store": "WHISKY MEW (this listing)",
    "lowest_url": "",
    "series": "WHISKY MEW x Innocent Rouge",
-   "series_full": "WHISKY MEW x Innocent Rouge"
+   "series_full": "WHISKY MEW x Innocent Rouge",
+   "store_price_current": "JPY 37,400",
+   "store_price_msrp": "JPY 37,400 incl. tax",
+   "converted_fields": [
+    "price",
+    "price_current",
+    "price_msrp",
+    "price_lowest",
+    "notes"
+   ]
   },
   {
    "name": "LOTR Shadow and Flame Single Malt",
@@ -822,7 +908,7 @@
    "type": "Single malt Scotch (Bowmore 2006, 20 yr)",
    "type_full": "Single malt Scotch (Bowmore 2006, 20 yr)",
    "type_cat": "Scotch",
-   "price": "JPY 33,000",
+   "price": "≈ $203",
    "url": "https://whiskymew.jp/items/2027/blue-giant-supreme/item-blue-giant-supreme.html",
    "seller": "whiskymew.jp",
    "region": "Non-US",
@@ -833,14 +919,21 @@
    "verdict": "Lottery has not opened; sold only by WHISKY MEW.",
    "verdict_class": "none",
    "verdict_label": "No comparison",
-   "price_current": "JPY 33,000",
-   "price_msrp": "JPY 33,000 incl. tax (WHISKY MEW)",
+   "price_current": "≈ $203",
+   "price_msrp": "≈ $203 incl. tax (WHISKY MEW)",
    "price_lowest": "none",
    "size": "700ml · 51.2% ABV",
    "lowest_store": "",
    "lowest_url": "",
    "series": "WHISKY MEW x BLUE GIANT SUPREME",
-   "series_full": "WHISKY MEW x BLUE GIANT SUPREME"
+   "series_full": "WHISKY MEW x BLUE GIANT SUPREME",
+   "store_price_current": "JPY 33,000",
+   "store_price_msrp": "JPY 33,000 incl. tax",
+   "converted_fields": [
+    "price",
+    "price_current",
+    "price_msrp"
+   ]
   },
   {
    "name": "GoT Kyro Whisky of Fire",
@@ -857,7 +950,7 @@
    "got_tag": "",
    "house": "",
    "notes": "sold out on store (Shopify available false, Dec 7)",
-   "price_check": "Flaviar $69.99 (only some state variants available); UK GBP 74.95 (Master of Malt, HTFW).",
+   "price_check": "Flaviar $69.99 (only some state variants available); UK ≈ $96 (Master of Malt, HTFW).",
    "verdict": "This is the lowest price we found (next: $69.99 at Flaviar).",
    "verdict_class": "good",
    "verdict_label": "Best price",
@@ -868,7 +961,10 @@
    "lowest_store": "Kyro Distillery (this listing)",
    "lowest_url": "https://kyrodistillery.com/products/whisky-of-fire",
    "series": "Game of Thrones x Kyro",
-   "series_full": "Game of Thrones x Kyro"
+   "series_full": "Game of Thrones x Kyro",
+   "converted_fields": [
+    "price_check"
+   ]
   },
   {
    "name": "GoT Kyro Whisky of Blood",
@@ -885,7 +981,7 @@
    "got_tag": "",
    "house": "",
    "notes": "sold out on store (Shopify available false, Dec 7)",
-   "price_check": "Flaviar $69.99 (some states); UK GBP 71.90-74.95 (The Whisky World, HTFW, MoM).",
+   "price_check": "Flaviar $69.99 (some states); UK ≈ $92–$96 (The Whisky World, HTFW, MoM).",
    "verdict": "This is the lowest price we found (next: $69.99 at Flaviar).",
    "verdict_class": "good",
    "verdict_label": "Best price",
@@ -896,7 +992,10 @@
    "lowest_store": "Kyro Distillery (this listing)",
    "lowest_url": "https://kyrodistillery.com/products/whisky-of-blood",
    "series": "Game of Thrones x Kyro",
-   "series_full": "Game of Thrones x Kyro"
+   "series_full": "Game of Thrones x Kyro",
+   "converted_fields": [
+    "price_check"
+   ]
   },
   {
    "name": "Ultraman 60th Anniversary WHISKY MEW single malts",
@@ -904,27 +1003,36 @@
    "status": "Watching",
    "franchise": "Ultraman",
    "type": "Single malt Scotch + blended malt Scotch",
-   "type_full": "Single malt Scotch + blended malt Scotch (Springbank 2000 23yr JPY 165,000; Campbeltown Blended Malt 2016 8yr JPY 23,100)",
+   "type_full": "Single malt Scotch + blended malt Scotch (Springbank 2000 23yr ≈ $1,015; Campbeltown Blended Malt 2016 8yr ≈ $142)",
    "type_cat": "Scotch",
-   "price": "JPY 23,100-165,000",
+   "price": "≈ $142–$1,015",
    "url": "https://whiskymew.jp/items/2026/ultraman/item-ultraman.html",
    "seller": "whiskymew.jp",
    "region": "Non-US",
    "got_tag": "",
    "house": "",
-   "notes": "Announced Oct 26 (ShoPro press release on PR Times). Japan-only lottery CLOSED Nov 17 6:59AM PT (moved to Watching Nov 23; second wave details expected Nov 24, lottery from Dec 7) (Nov 10 12:00 - Nov 17 23:59 JST); re-confirmed Nov 5; WHISKY MEW membership required, 1 application / 1 bottle per person, no overseas shipping or forwarding. Lottery lots: Springbank 46 of 80 bottles, Campbeltown Blended Malt 39 of 82. Springbank comes boxed. Second wave (Ultra Kaiju labels: Glen Moray 2007 JPY 23,100, Kildalton 2009 JPY 33,000) lottery planned from Dec 7, details Nov 24",
+   "notes": "Announced Oct 26 (ShoPro press release on PR Times). Japan-only lottery CLOSED Nov 17 6:59AM PT (moved to Watching Nov 23; second wave details expected Nov 24, lottery from Dec 7) (Nov 10 12:00 - Nov 17 23:59 JST); re-confirmed Nov 5; WHISKY MEW membership required, 1 application / 1 bottle per person, no overseas shipping or forwarding. Lottery lots: Springbank 46 of 80 bottles, Campbeltown Blended Malt 39 of 82. Springbank comes boxed. Second wave (Ultra Kaiju labels: Glen Moray 2007 ≈ $142, Kildalton 2009 ≈ $203) lottery planned from Dec 7, details Nov 24",
    "price_check": "lottery-only.",
    "verdict": "No other seller to compare (Japan-only lottery).",
    "verdict_class": "none",
    "verdict_label": "No comparison",
-   "price_current": "JPY 23,100-165,000",
-   "price_msrp": "JPY 23,100-165,000 incl. tax (WHISKY MEW lottery price)",
+   "price_current": "≈ $142–$1,015",
+   "price_msrp": "≈ $142–$1,015 incl. tax (WHISKY MEW lottery price)",
    "price_lowest": "none",
    "size": "700ml each (Springbank 2000 41.9% · Campbeltown Blended Malt 2016 58.4%)",
    "lowest_store": "",
    "lowest_url": "",
    "series": "WHISKY MEW x Ultraman Series 60th Anniversary",
-   "series_full": "WHISKY MEW x Ultraman Series 60th Anniversary - Wave 1 (Ultraman labels)"
+   "series_full": "WHISKY MEW x Ultraman Series 60th Anniversary - Wave 1 (Ultraman labels)",
+   "store_price_current": "JPY 23,100-165,000",
+   "store_price_msrp": "JPY 23,100-165,000 incl. tax",
+   "converted_fields": [
+    "price",
+    "price_current",
+    "price_msrp",
+    "notes",
+    "type_full"
+   ]
   },
   {
    "name": "Star Trek Captain's Table 2.0 10yr Bourbon, Barrel #2084",
@@ -1074,7 +1182,7 @@
    "type": "Liqueur",
    "type_full": "Liqueur (blue Hawaii-style, 7% ABV, 500ml, with box, ice cube and sticker)",
    "type_cat": "Liqueur",
-   "price": "JPY 5,500",
+   "price": "≈ $34",
    "url": "https://sakehinata.com/products/the-ghost-in-the-shell",
    "seller": "sakehinata.com",
    "region": "Non-US",
@@ -1085,14 +1193,21 @@
    "verdict": "No other seller to compare (sold only by Sakehinata in Japan).",
    "verdict_class": "none",
    "verdict_label": "No comparison",
-   "price_current": "JPY 5,500",
-   "price_msrp": "JPY 5,500 incl. tax, shipping extra (Sakehinata)",
+   "price_current": "≈ $34",
+   "price_msrp": "≈ $34 incl. tax, shipping extra (Sakehinata)",
    "price_lowest": "none",
    "size": "500ml · 7% ABV (+ box, ice cube, sticker)",
    "lowest_store": "",
    "lowest_url": "",
    "series": "THE GHOST IN THE SHELL (2026 anime) official collab",
-   "series_full": "THE GHOST IN THE SHELL (2026 anime) official collab"
+   "series_full": "THE GHOST IN THE SHELL (2026 anime) official collab",
+   "store_price_current": "JPY 5,500",
+   "store_price_msrp": "JPY 5,500 incl. tax, shipping extra",
+   "converted_fields": [
+    "price",
+    "price_current",
+    "price_msrp"
+   ]
   }
  ],
  "got_checklist": [
@@ -1120,7 +1235,7 @@
    "bottle": "Talisker Select Reserve",
    "listed": true,
    "item": "GoT Talisker Select Reserve House Greyjoy",
-   "price": "GBP 104.99",
+   "price": "≈ $134",
    "url": "https://lochsofwhisky.com/talisker-select-reserve-game-of-thrones-house-greyjoy"
   },
   {
@@ -1138,7 +1253,7 @@
    "bottle": "Oban Bay Reserve",
    "listed": true,
    "item": "GoT Oban Night's Watch",
-   "price": "GBP 74.99",
+   "price": "≈ $96",
    "url": "https://lochsofwhisky.com/oban-bay-reserve-game-of-thrones-the-nights-watch"
   },
   {
@@ -1165,7 +1280,7 @@
    "bottle": "Singleton of Glendullan Select",
    "listed": true,
    "item": "GoT Singleton House Tully",
-   "price": "GBP 79.99",
+   "price": "≈ $102",
    "url": "https://lochsofwhisky.com/singleton-glendullan-game-of-thrones-house-tully"
   },
   {
