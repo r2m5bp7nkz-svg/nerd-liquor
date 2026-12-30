@@ -4,12 +4,12 @@
  "fx": {
   "source": "open.er-api.com",
   "status": "live",
-  "date": "Dec 28, 2026",
+  "date": "Dec 29, 2026",
   "rates": {
-   "GBP": 1.277412,
-   "JPY": 0.006151
+   "GBP": 1.276008,
+   "JPY": 0.006147
   },
-  "note": "Prices listed by stores in other currencies are converted to US dollars at the exchange rate of Dec 28, 2026. Converted prices (marked ≈) exclude international shipping, import duties and card foreign-exchange fees."
+  "note": "Prices listed by stores in other currencies are converted to US dollars at the exchange rate of Dec 29, 2026. Converted prices (marked ≈) exclude international shipping, import duties and card foreign-exchange fees."
  },
  "items": [
   {
@@ -219,7 +219,7 @@
    "region": "US",
    "got_tag": "GoT 2018 House Collection: House Stark",
    "house": "Stark",
-   "notes": "US (Hemet, CA; ships to most states), \"In stock and ready to ship\" | Other options: K&W Liquors (Franklin Square, NY) $46.99, 1 in stock with add-to-cart (re-checked Oct 18; K&W ships within NY State only) (https://www.kandwliquor.com/spirits/Game-of-Thrones-Dalwhinnie-House-Stark-Winter-s-Frost-Limited-Edition-Single-Malt-Scotch-w9082228t1). UK: Robertsons of Pitlochry ≈ $101, 1 in stock, consignment (https://robertsonsofpitlochry.com/product/dalwhinnie-distillery-game-of-thrones-house-stark-43-abv-700ml/); DJC Trading ≈ $141, 1 left.",
+   "notes": "US (Hemet, CA; ships to most states), \"In stock and ready to ship\" | Other options: K&W Liquors (Franklin Square, NY) $46.99, 1 in stock with add-to-cart (re-checked Oct 18; K&W ships within NY State only) (https://www.kandwliquor.com/spirits/Game-of-Thrones-Dalwhinnie-House-Stark-Winter-s-Frost-Limited-Edition-Single-Malt-Scotch-w9082228t1). UK: Robertsons of Pitlochry ≈ $101, 1 in stock, consignment (https://robertsonsofpitlochry.com/product/dalwhinnie-distillery-game-of-thrones-house-stark-43-abv-700ml/); DJC Trading ≈ $140, 1 left.",
    "price_check": "Wooden Cork's last price was $49.99 (sold out).",
    "verdict": "Cheapest elsewhere: $46.99 at K&W Liquors, NY (1 in stock, ships within NY only); this listing is $93 more.",
    "verdict_class": "warn",
@@ -683,7 +683,7 @@
    "status": "Available now",
    "franchise": "Ghost in the Shell",
    "type": "Single malt Scotch",
-   "type_full": "Single malt Scotch (Glen Grant 2009 ≈ $142; Secret Speyside 1994 ≈ $244)",
+   "type_full": "Single malt Scotch (Glen Grant 2009 ≈ $142; Secret Speyside 1994 ≈ $243)",
    "type_cat": "Scotch",
    "price": "≈ $142",
    "url": "https://whiskymew.jp/items/2026/gits/item-gits-A.html",
@@ -697,7 +697,7 @@
    "verdict_class": "none",
    "verdict_label": "No comparison",
    "price_current": "≈ $142",
-   "price_msrp": "≈ $142–$244 (WHISKY MEW lottery price)",
+   "price_msrp": "≈ $142–$243 (WHISKY MEW lottery price)",
    "price_lowest": "none",
    "size": "700ml each (Glen Grant 2009 53.8% · Secret Speyside 1994 49.2%)",
    "lowest_store": "",
@@ -1003,9 +1003,9 @@
    "status": "Watching",
    "franchise": "Ultraman",
    "type": "Single malt Scotch + blended malt Scotch",
-   "type_full": "Single malt Scotch + blended malt Scotch (Springbank 2000 23yr ≈ $1,015; Campbeltown Blended Malt 2016 8yr ≈ $142)",
+   "type_full": "Single malt Scotch + blended malt Scotch (Springbank 2000 23yr ≈ $1,014; Campbeltown Blended Malt 2016 8yr ≈ $142)",
    "type_cat": "Scotch",
-   "price": "≈ $142–$1,015",
+   "price": "≈ $142–$1,014",
    "url": "https://whiskymew.jp/items/2026/ultraman/item-ultraman.html",
    "seller": "whiskymew.jp",
    "region": "Non-US",
@@ -1016,8 +1016,8 @@
    "verdict": "No other seller to compare (Japan-only lottery).",
    "verdict_class": "none",
    "verdict_label": "No comparison",
-   "price_current": "≈ $142–$1,015",
-   "price_msrp": "≈ $142–$1,015 incl. tax (WHISKY MEW lottery price)",
+   "price_current": "≈ $142–$1,014",
+   "price_msrp": "≈ $142–$1,014 incl. tax (WHISKY MEW lottery price)",
    "price_lowest": "none",
    "size": "700ml each (Springbank 2000 41.9% · Campbeltown Blended Malt 2016 58.4%)",
    "lowest_store": "",
@@ -1301,5 +1301,1023 @@
    "price": "$69.99",
    "url": "https://canawineco.com/products/johnnie-walker-game-of-thrones-limited-edition-white-walker-blended-scotch-whisky-750ml"
   }
- ]
+ ],
+ "awards": [
+  {
+   "name": "Pure Antique 20 Year Old Straight Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2024",
+     "award": "Best Overall Bourbon",
+     "label": "SFWSC 2024: Best Overall Bourbon"
+    },
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2024",
+     "award": "Best Small Batch Bourbon – 11 Years & Older",
+     "label": "SFWSC 2024: Best Small Batch Bourbon – 11 Years & Older"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2024"
+   ],
+   "size": "750ml · 57.7% ABV",
+   "retail": "$899 (Forbes, Oct 2024)",
+   "current": "$899.99",
+   "url": "https://kegnbottle.com/products/pure-antique-20-year-old-bourbon-whiskey-750ml",
+   "seller": "Keg N Bottle",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "",
+   "notes": "Keg N Bottle (Southern California) showed in stock Dec 30; its shipping policy ships within the U.S. and does not exclude California.",
+   "source": "Tasting Alliance Top Shelf 2024 gala list; Forbes (Micallef) Oct 16 2024",
+   "markup": ""
+  },
+  {
+   "name": "Elijah Craig Barrel Proof Bourbon, Batch C923",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2024",
+     "award": "Best Straight Bourbon",
+     "label": "SFWSC 2024: Best Straight Bourbon"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2024"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "Batch release; later batches are different whiskey.",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2024 gala list; Heaven Hill press release Nov 12 2024",
+   "markup": ""
+  },
+  {
+   "name": "Blue Run Trifecta Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2024",
+     "award": "Best Small Batch Bourbon – 6 to 10 Years",
+     "label": "SFWSC 2024: Best Small Batch Bourbon – 6 to 10 Years"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2024"
+   ],
+   "size": "750ml · 58.55% ABV (117.1 proof)",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "Seelbach's has it at $169.99, but I could not confirm Seelbach's ships to California.",
+   "source": "Tasting Alliance Top Shelf 2024 gala list; Blue Run awards page",
+   "markup": ""
+  },
+  {
+   "name": "Hidden Barn Kentucky Straight Bourbon, Series One Batch 23B",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2024",
+     "award": "Best Small Batch Bourbon – Up to 5 Years",
+     "label": "SFWSC 2024: Best Small Batch Bourbon – Up to 5 Years"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2024"
+   ],
+   "size": "750ml · 55.05% ABV (110.1 proof)",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "Batch release; later batches differ.",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2024 gala list; The Bourbon Flight Oct 9 2024",
+   "markup": ""
+  },
+  {
+   "name": "Elijah Craig 18 Year Old Single Barrel Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2024",
+     "award": "Best Single Barrel Bourbon – 11 Years & Older",
+     "label": "SFWSC 2024: Best Single Barrel Bourbon – 11 Years & Older"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2024"
+   ],
+   "size": "750ml",
+   "retail": "",
+   "current": "$165.00",
+   "url": "https://ludwigsfinewine.com/products/elijah-craig-single-barrel-bourbon-18-year-750-ml",
+   "seller": "Ludwig's Fine Wine",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "Single barrel; each barrel differs.",
+   "notes": "Mission Trails also has it at $169.99.",
+   "source": "Tasting Alliance Top Shelf 2024 gala list; Heaven Hill press release Nov 12 2024",
+   "markup": ""
+  },
+  {
+   "name": "Larceny Barrel Proof Bourbon, Batch A124",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2024",
+     "award": "Best Wheated Bourbon",
+     "label": "SFWSC 2024: Best Wheated Bourbon"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2024"
+   ],
+   "size": "750ml · 62.9% ABV (125.8 proof)",
+   "retail": "",
+   "current": "$79.00",
+   "url": "https://www.liquoronbroadway.com/products/larceny-barrel-proof-bourbon-batch-a123-125-8-proof-copy",
+   "seller": "Liquor On Broadway",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "Batch release; later batches are different whiskey.",
+   "notes": "The winning batch A124 itself is in stock.",
+   "source": "Tasting Alliance Top Shelf 2024 gala list; Heaven Hill press release Nov 12 2024",
+   "markup": ""
+  },
+  {
+   "name": "Starlight Distillery Mizunara Reserve Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Overall Bourbon",
+     "label": "SFWSC 2025: Best Overall Bourbon"
+    },
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Special Barrel-Finished Bourbon",
+     "label": "SFWSC 2025: Best Special Barrel-Finished Bourbon"
+    },
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best of Class Special Barrel-Finished Bourbon",
+     "label": "SFWSC 2026: Best of Class Special Barrel-Finished Bourbon"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2025",
+    "2026"
+   ],
+   "size": "",
+   "retail": "$150 (Drinkhacker, Oct 2026)",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "Starlight won this category two years running; the 2026 winner may be a later batch than the 2025 one.",
+   "notes": "Seelbach's lists a Mizunara Finished Bourbon Batch 003 at $149.99, but I could not confirm Seelbach's ships to California.",
+   "source": "Tasting Alliance Top Shelf 2025 and 2026 results; The Whiskey Wash Nov 2026",
+   "markup": ""
+  },
+  {
+   "name": "Elijah Craig Barrel Proof Bourbon, Batch C924",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Straight Bourbon",
+     "label": "SFWSC 2025: Best Straight Bourbon"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "750ml · 64.5% ABV (129 proof)",
+   "retail": "",
+   "current": "$74.99",
+   "url": "https://missiontrailswineandspirits.com/products/elijah-craig-barrel-proof-batch-c924",
+   "seller": "Mission Trails Wine & Spirits",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "Batch release; later batches are different whiskey.",
+   "notes": "The winning batch C924 itself is in stock.",
+   "source": "Tasting Alliance Top Shelf 2025 gala list",
+   "markup": ""
+  },
+  {
+   "name": "1792 Small Batch Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Small Batch Bourbon – Up to 5 Years",
+     "label": "SFWSC 2025: Best Small Batch Bourbon – Up to 5 Years"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "750ml",
+   "retail": "",
+   "current": "$29.99",
+   "url": "https://www.liquoronbroadway.com/products/small-batch-1792-bourbon",
+   "seller": "Liquor On Broadway",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "",
+   "notes": "Mission Trails also has it at $32.99.",
+   "source": "Tasting Alliance Top Shelf 2025 gala list",
+   "markup": ""
+  },
+  {
+   "name": "ASW Distillery Fiddler Encore Bourbon – Georgia Oak",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Small Batch Bourbon – 6 to 10 Years",
+     "label": "SFWSC 2025: Best Small Batch Bourbon – 6 to 10 Years"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2025 gala list",
+   "markup": ""
+  },
+  {
+   "name": "O.K.I. 15 Year Old Kentucky Straight Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Small Batch Bourbon – 11 Years & Older",
+     "label": "SFWSC 2025: Best Small Batch Bourbon – 11 Years & Older"
+    },
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Overall Small Batch Bourbon",
+     "label": "SFWSC 2025: Best Overall Small Batch Bourbon"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2025 gala list",
+   "markup": ""
+  },
+  {
+   "name": "Safai 8 Year Old Kentucky Straight Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Single Barrel Bourbon – Up to 10 Years",
+     "label": "SFWSC 2025: Best Single Barrel Bourbon – Up to 10 Years"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2025 gala list",
+   "markup": ""
+  },
+  {
+   "name": "O.K.I. 16 Year Old Single Barrel Kentucky Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Single Barrel Bourbon – 11 Years & Older",
+     "label": "SFWSC 2025: Best Single Barrel Bourbon – 11 Years & Older"
+    },
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Single Barrel Bourbon",
+     "label": "SFWSC 2025: Best Single Barrel Bourbon"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "Single barrel; each barrel differs.",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2025 gala list",
+   "markup": ""
+  },
+  {
+   "name": "Frank August Case Study: 05 Wheated Reserve (5 Barrel Batch) Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2025",
+     "award": "Best Wheated Bourbon",
+     "label": "SFWSC 2025: Best Wheated Bourbon"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2025 gala list",
+   "markup": ""
+  },
+  {
+   "name": "Elijah Craig 15 Year Old Single Barrel Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best Overall Bourbon",
+     "label": "SFWSC 2026: Best Overall Bourbon"
+    },
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best Overall Single Barrel Bourbon",
+     "label": "SFWSC 2026: Best Overall Single Barrel Bourbon"
+    },
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best of Class Single Barrel Bourbon, 11 Years and Older",
+     "label": "SFWSC 2026: Best of Class Single Barrel Bourbon, 11 Years and Older"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "750ml · 54% ABV (108 proof)",
+   "retail": "$150 (suggested retail, Forbes Dec 2026)",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "Single barrel; each barrel differs.",
+   "notes": "Sold out at Mission Trails, Ludwig's and Seelbach's on Dec 30; Flaviar shows $320.99-$374.99 (state-dependent), more than double retail.",
+   "source": "Tasting Alliance Top Shelf 2026 complete results",
+   "markup": ""
+  },
+  {
+   "name": "Pinhook 10 Year Vertical Series Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best of Class Straight Bourbon",
+     "label": "SFWSC 2026: Best of Class Straight Bourbon"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "750ml · 57.95% ABV (115.9 proof)",
+   "retail": "$100 (Forbes, Dec 2026)",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "The 10-year release; the series has moved on to an 11-year release.",
+   "notes": "Forbes (Dec 29, 2026) says the winning 10-year bottle has sold out on Pinhook's site; the series continues with an 11-year release.",
+   "source": "Tasting Alliance Top Shelf 2026 complete results; Forbes Dec 29 2026",
+   "markup": ""
+  },
+  {
+   "name": "Wheel Horse Barrel Master Select Batch #2 Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best of Class Small Batch Bourbon, Up to 5 Years",
+     "label": "SFWSC 2026: Best of Class Small Batch Bourbon, Up to 5 Years"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "",
+   "retail": "about $43 (The Whiskey Wash, Nov 2026)",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "Batch release.",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2026 complete results",
+   "markup": ""
+  },
+  {
+   "name": "Time Sipping Away Small Batch Straight Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best of Class Small Batch Bourbon, 6 to 10 Years",
+     "label": "SFWSC 2026: Best of Class Small Batch Bourbon, 6 to 10 Years"
+    },
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best Overall Small Batch Bourbon",
+     "label": "SFWSC 2026: Best Overall Small Batch Bourbon"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2026 complete results",
+   "markup": ""
+  },
+  {
+   "name": "Henry McKenna Single Barrel 10 Year Old Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best of Class Single Barrel Bourbon, Up to 10 Years",
+     "label": "SFWSC 2026: Best of Class Single Barrel Bourbon, Up to 10 Years"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "750ml · 50% ABV (bottled-in-bond)",
+   "retail": "",
+   "current": "$64.99",
+   "url": "https://missiontrailswineandspirits.com/products/henry-mckenna-single-barrel",
+   "seller": "Mission Trails Wine & Spirits",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "Single barrel; each barrel differs.",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2026 complete results",
+   "markup": ""
+  },
+  {
+   "name": "Heaven Hill Traditional Barrel Series Kentucky Straight Wheated Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best of Class Wheated Bourbon",
+     "label": "SFWSC 2026: Best of Class Wheated Bourbon"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "750ml",
+   "retail": "",
+   "current": "$99.99",
+   "url": "https://missiontrailswineandspirits.com/products/heaven-hill-grain-to-glass-wheated-bourbon-2026-release",
+   "seller": "Mission Trails Wine & Spirits",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "",
+   "notes": "Listed by the store as \"Heaven Hill Grain To Glass Wheated Bourbon 2026 Release\"; confirm it is the Traditional Barrel Series bottling.",
+   "source": "Tasting Alliance Top Shelf 2026 complete results",
+   "markup": ""
+  },
+  {
+   "name": "Wenzel Distillery Toasted Bourbon",
+   "awards": [
+    {
+     "comp": "SFWSC",
+     "comp_name": "San Francisco World Spirits Competition",
+     "year": "2026",
+     "award": "Best of Class Blend of Straight Bourbons",
+     "label": "SFWSC 2026: Best of Class Blend of Straight Bourbons"
+    }
+   ],
+   "competitions": [
+    "SFWSC"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "",
+   "source": "Tasting Alliance Top Shelf 2026 complete results",
+   "markup": ""
+  },
+  {
+   "name": "1792 12 Year Old Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2024",
+     "award": "World's Best Bourbon",
+     "label": "WWA 2024: World's Best Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2024"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "",
+   "source": "Cocktails & Bars, WWA 2024 global winners",
+   "markup": ""
+  },
+  {
+   "name": "Four Roses Single Barrel Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2024",
+     "award": "World's Best Single Barrel Bourbon",
+     "label": "WWA 2024: World's Best Single Barrel Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2024"
+   ],
+   "size": "750ml · 50% ABV (100 proof)",
+   "retail": "",
+   "current": "$47.99",
+   "url": "https://www.liquoronbroadway.com/products/four-roses-single-barrel-kentucky-straight-bourbon-whiskey-750ml",
+   "seller": "Liquor On Broadway",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "Single barrel; each barrel differs.",
+   "notes": "Mission Trails also has it at $49.99.",
+   "source": "Cocktails & Bars, WWA 2024 global winners; Four Roses press release",
+   "markup": ""
+  },
+  {
+   "name": "Laws Whiskey House Four Grain Bourbon Cask Strength",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2024",
+     "award": "World's Best Small Batch Bourbon",
+     "label": "WWA 2024: World's Best Small Batch Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2024"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "Seelbach's has a Four Grain Cask Strength at $109.99, but I could not confirm Seelbach's ships to California.",
+   "source": "Cocktails & Bars, WWA 2024 global winners",
+   "markup": ""
+  },
+  {
+   "name": "Breckenridge Port Cask Finish Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2024",
+     "award": "World's Best Finished Bourbon",
+     "label": "WWA 2024: World's Best Finished Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2024"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "",
+   "source": "Cocktails & Bars, WWA 2024 global winners",
+   "markup": ""
+  },
+  {
+   "name": "Old Fitzgerald 2024 VVS Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2025",
+     "award": "World's Best Bourbon",
+     "label": "WWA 2025: World's Best Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "Annual VVS release; later years differ.",
+   "notes": "",
+   "source": "Master of Malt, WWA 2025 winners",
+   "markup": ""
+  },
+  {
+   "name": "Blanton's Straight From The Barrel Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2025",
+     "award": "World's Best Single Barrel Bourbon",
+     "label": "WWA 2025: World's Best Single Barrel Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "750ml",
+   "retail": "",
+   "current": "$199.99",
+   "url": "https://missiontrailswineandspirits.com/products/blanton-s-straight-from-the-barrel",
+   "seller": "Mission Trails Wine & Spirits",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "Single barrel; each barrel differs.",
+   "notes": "",
+   "source": "Master of Malt, WWA 2025 winners",
+   "markup": "Well above typical retail"
+  },
+  {
+   "name": "Boulder Spirits 2024 Cask Strength Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2025",
+     "award": "World's Best Small Batch Bourbon",
+     "label": "WWA 2025: World's Best Small Batch Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "2024 release.",
+   "notes": "",
+   "source": "Master of Malt, WWA 2025 winners",
+   "markup": ""
+  },
+  {
+   "name": "Wenzel Sherry Finished Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2025",
+     "award": "World's Best Finished Bourbon",
+     "label": "WWA 2025: World's Best Finished Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2025"
+   ],
+   "size": "",
+   "retail": "",
+   "current": "",
+   "url": "",
+   "seller": "",
+   "availability": "No seller found right now",
+   "available": false,
+   "batch_note": "",
+   "notes": "",
+   "source": "Master of Malt, WWA 2025 winners",
+   "markup": ""
+  },
+  {
+   "name": "New Riff Bottled-in-Bond Kentucky Straight Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2026",
+     "award": "World's Best Bourbon",
+     "label": "WWA 2026: World's Best Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "750ml · 50% ABV (100 proof)",
+   "retail": "$40 (Forbes, Dec 2026)",
+   "current": "$42.99",
+   "url": "https://missiontrailswineandspirits.com/products/new-riff-bourbon",
+   "seller": "Mission Trails Wine & Spirits",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "",
+   "notes": "",
+   "source": "Whisky Magazine Japan, WWA 2026 final results; Forbes Dec 29 2026",
+   "markup": ""
+  },
+  {
+   "name": "Elmer T. Lee Single Barrel Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2026",
+     "award": "World's Best Single Barrel Bourbon",
+     "label": "WWA 2026: World's Best Single Barrel Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "750ml",
+   "retail": "",
+   "current": "$179.99",
+   "url": "https://missiontrailswineandspirits.com/products/elmer-t-lee-single-barrel",
+   "seller": "Mission Trails Wine & Spirits",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "Single barrel; each barrel differs.",
+   "notes": "",
+   "source": "Whisky Magazine Japan, WWA 2026 final results",
+   "markup": "Well above typical retail"
+  },
+  {
+   "name": "Colonel E.H. Taylor Small Batch Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2026",
+     "award": "World's Best Small Batch Bourbon",
+     "label": "WWA 2026: World's Best Small Batch Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "750ml",
+   "retail": "",
+   "current": "$59.99",
+   "url": "https://missiontrailswineandspirits.com/products/e-h-taylor-small-batch",
+   "seller": "Mission Trails Wine & Spirits",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "",
+   "notes": "",
+   "source": "Whisky Magazine Japan, WWA 2026 final results",
+   "markup": ""
+  },
+  {
+   "name": "Maker's Mark 46 Bourbon",
+   "awards": [
+    {
+     "comp": "WWA",
+     "comp_name": "World Whiskies Awards",
+     "year": "2026",
+     "award": "World's Best Finished Bourbon",
+     "label": "WWA 2026: World's Best Finished Bourbon"
+    }
+   ],
+   "competitions": [
+    "WWA"
+   ],
+   "years": [
+    "2026"
+   ],
+   "size": "750ml",
+   "retail": "",
+   "current": "$39.99",
+   "url": "https://missiontrailswineandspirits.com/products/makers-46",
+   "seller": "Mission Trails Wine & Spirits",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "",
+   "notes": "",
+   "source": "Whisky Magazine Japan, WWA 2026 final results",
+   "markup": ""
+  }
+ ],
+ "awards_source": "bourbon-award-winners.md",
+ "awards_updated": "Dec 30, 2026"
 }

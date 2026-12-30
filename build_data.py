@@ -217,10 +217,61 @@ for key, label in [('Mortlach', 'Mortlach 15 "Six Kingdoms" (9th & final release
                           item=it['name'] if it else None, price=it['price'] if it else None,
                           url=it['url'] if it else None))
 
+
+# ---- Bourbon award winners (added Dec 30, 2026) ------------------------------
+# Separate source file; never mixed into the nerd-liquor items.
+AWARDS_SRC = '/workspace/bourbon-award-winners.md'
+COMP_NAMES = {'SFWSC': 'San Francisco World Spirits Competition', 'WWA': 'World Whiskies Awards'}
+awards = []
+awards_updated = ''
+try:
+    amd = open(AWARDS_SRC, encoding='utf-8').read()
+except FileNotFoundError:
+    amd = ''
+m = re.search(r'\(updated ([^)]+)\)', amd)
+if m: awards_updated = m.group(1)
+in_winners = False
+for line in amd.splitlines():
+    h = re.match(r'^##\s+(.*)', line)
+    if h:
+        in_winners = h.group(1).strip().lower().startswith('winners')
+        continue
+    if not (in_winners and line.startswith('- ')): continue
+    parts = [p.strip() for p in line[2:].split(' | ')]
+    name = parts[0]
+    rest = parts[1:]
+    def af(key):
+        return next((re.sub(r'^' + key + r':\s*', '', p, flags=re.I) for p in rest if p.lower().startswith(key.lower() + ':')), '')
+    aw_raw = af('Awards')
+    aw_list = []
+    for a in [x.strip() for x in aw_raw.split(';') if x.strip()]:
+        am = re.match(r'^(SFWSC|WWA)\s+(\d{4}):\s*(.*)$', a)
+        if not am: raise SystemExit(f'bad award "{a}" for: {name}')
+        aw_list.append(dict(comp=am.group(1), comp_name=COMP_NAMES[am.group(1)], year=am.group(2), award=am.group(3).strip(),
+                            label=f"{am.group(1)} {am.group(2)}: {am.group(3).strip()}"))
+    if not aw_list: raise SystemExit(f'missing Awards for: {name}')
+    url = next((p for p in rest if p.startswith('http')), '')
+    avail = af('Availability') or 'No seller found right now'
+    host = (urlparse(url).hostname or '').replace('www.', '') if url else ''
+    awards.append(dict(
+        name=name, awards=aw_list,
+        competitions=sorted({a['comp'] for a in aw_list}), years=sorted({a['year'] for a in aw_list}),
+        size=af('Size'), retail=af('Retail'), current=af('Current'), url=url,
+        seller=af('Seller') or host, availability=avail, available=avail.lower().startswith('available'),
+        batch_note=af('Batch note'), notes=af('Notes'), source=af('Source'), markup=af('Markup')))
+for a in awards:
+    for key in ('retail', 'current', 'notes', 'batch_note', 'markup', 'size'):
+        if has_foreign(a.get(key)):
+            if key in ('retail', 'current'):
+                a['store_price_' + key] = store_price(a[key])
+            a[key] = usd_text(a[key])
+# -----------------------------------------------------------------------------
+
 fx_used = sorted({c for it in items for k in ('store_price_current', 'store_price_msrp') for c in [str(it.get(k, '')).split(' ')[0]] if c and c in FX['rates']})
 fx_info = dict(source=FX.get('source'), status=FX.get('status'), date=FX.get('date'),
                rates={c: round(1 / FX['rates'][c], 6) for c in fx_used},
                note='Prices listed by stores in other currencies are converted to US dollars at the exchange rate of ' + str(FX.get('date')) + '. Converted prices (marked ≈) exclude international shipping, import duties and card foreign-exchange fees.')
-json.dump(dict(updated=updated, source=os.path.basename(SRC), fx=fx_info, items=items, got_checklist=checklist),
+json.dump(dict(updated=updated, source=os.path.basename(SRC), fx=fx_info, items=items, got_checklist=checklist,
+          awards=awards, awards_source=os.path.basename(AWARDS_SRC), awards_updated=awards_updated),
           open(OUT, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
-print(f'wrote {OUT}: {len(items)} items, {len(checklist)} checklist rows, updated {updated}')
+print(f'wrote {OUT}: {len(items)} items, {len(checklist)} checklist rows, {len(awards)} award winners, updated {updated}')
