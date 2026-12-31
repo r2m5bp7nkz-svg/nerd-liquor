@@ -258,7 +258,8 @@ for line in amd.splitlines():
         competitions=sorted({a['comp'] for a in aw_list}), years=sorted({a['year'] for a in aw_list}),
         size=af('Size'), retail=af('Retail'), current=af('Current'), url=url,
         seller=af('Seller') or host, availability=avail, available=avail.lower().startswith('available'),
-        batch_note=af('Batch note'), notes=af('Notes'), source=af('Source'), markup=af('Markup')))
+        batch_note=af('Batch note'), notes=af('Notes'), source=af('Source'), markup=af('Markup'),
+        proof=af('Proof'), proof2=af('Proof2')))
 for a in awards:
     for key in ('retail', 'current', 'notes', 'batch_note', 'markup', 'size'):
         if has_foreign(a.get(key)):

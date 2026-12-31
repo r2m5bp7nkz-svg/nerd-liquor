@@ -128,6 +128,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
 .tag.status-none{color:#cfc6b8;border-color:#4b443b;border-style:dashed}
 .tag.markup{color:#f3b3a8;border-color:#7a2a22;background:rgba(217,89,76,.12);font-weight:600}
 .batchnote{font-size:12.5px;color:var(--muted)}
+.proof{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.4}.proof a{color:var(--accent);text-decoration:none}.proof a:hover{text-decoration:underline}
 @media (max-width:520px){.awards>details.awroot>summary{font-size:23px;padding:14px}.awbody{padding:0 10px 14px}.awgroup .tbody{padding:0 8px 12px}}
 </style>
 </head>
@@ -300,11 +301,24 @@ function awardCard(a){
     '</div>';
   const aws='<ul class="award-list">'+a.awards.map(w=>'<li><b>'+esc(w.comp)+' '+esc(w.year)+'</b> · '+esc(w.award)+'</li>').join('')+'</ul>';
   const seller=a.available&&a.url?'<div class="seller">Seller: <a href="'+esc(a.url)+'" target="_blank" rel="noopener"><b>'+esc(a.seller)+'</b></a></div>':'';
+  const proofLabel=(u,isSecond)=>{
+    if(!u)return '';
+    if(u.includes('thetastingalliance.com'))return isSecond?'SFWSC finalists':'SFWSC results';
+    if(u.includes('whiskymag.jp')||u.includes('worldwhiskiesawards.com'))return 'WWA official results';
+    if(u.includes('newriffdistilling.com'))return 'New Riff official page';
+    if(u.includes('forbes.com'))return 'Forbes';
+    if(u.includes('foodandwine.com'))return 'Food & Wine';
+    if(u.includes('drinksdigest.com'))return 'Drinks Digest';
+    return 'Source';
+  };
+  const proofLinks=[a.proof?'<a href="'+esc(a.proof)+'" target="_blank" rel="noopener">'+esc(proofLabel(a.proof,false))+'</a>':'',a.proof2?'<a href="'+esc(a.proof2)+'" target="_blank" rel="noopener">'+esc(proofLabel(a.proof2,true))+'</a>':''].filter(Boolean);
+  const proofHtml=proofLinks.length?'<div class="proof">Proof: '+proofLinks.join(' · ')+'</div>':'';
   const accent=(a.competitions.includes('WWA')&&!a.competitions.includes('SFWSC'))?'#3f7fbf':'#c9a227';
   return '<article class="card" style="--accent:'+accent+'">'+
     '<div class="franchise">'+esc(a.competitions.map(c=>AWCOMP[c]||c).join(' · '))+'</div>'+
     '<h3 class="name">'+name+'</h3>'+aws+prices+
     '<div class="row">'+st+sz+mk+'</div>'+seller+
+    proofHtml+
     (a.batch_note?'<div class="batchnote">'+esc(a.batch_note)+'</div>':'')+
     (a.notes?'<details><summary>Notes</summary><p>'+linkify(a.notes)+'</p></details>':'')+
   '</article>';

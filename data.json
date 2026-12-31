@@ -1320,7 +1320,7 @@
    "years": [
     "2024"
    ],
-   "size": "750ml · 57.7% ABV",
+   "size": "750ml · 57.7% ABV (115.4 proof)",
    "retail": "$899 (Forbes, Oct 2024)",
    "current": "$899.99",
    "url": "https://kegnbottle.com/products/pure-antique-20-year-old-bourbon-whiskey-750ml",
@@ -1328,12 +1328,14 @@
    "availability": "Available",
    "available": true,
    "batch_note": "",
-   "notes": "Keg N Bottle (Southern California) showed in stock Dec 30; its shipping policy ships within the U.S. and does not exclude California.",
-   "source": "Tasting Alliance Top Shelf 2024 gala list; Forbes (Micallef) Oct 16 2024",
-   "markup": ""
+   "notes": "Bottled by Preservation Distillery & Farm; also won Best Small Batch Bourbon 11+ Years at SFWSC 2024. Keg N Bottle (Southern California) showed in stock Dec 31 and ships within the U.S. including California.",
+   "source": "Tasting Alliance Top Shelf 2024 gala list & 2024 finalist page; Forbes (Micallef) Oct 16, 2024",
+   "markup": "",
+   "proof": "https://thetastingalliance.com/top-shelf-2024-awards-gala-award-list/",
+   "proof2": "https://thetastingalliance.com/best-small-batch-bourbon-11-years-and-older-at-the-2024-sfwsc/"
   },
   {
-   "name": "Starlight Distillery Mizunara Reserve Bourbon",
+   "name": "Starlight Distillery Japanese Mizunara Reserve Finished Bourbon",
    "awards": [
     {
      "comp": "SFWSC",
@@ -1349,20 +1351,22 @@
    "years": [
     "2025"
    ],
-   "size": "",
-   "retail": "$150 (Drinkhacker, Oct 2026)",
+   "size": "750ml · Cask strength (varies by batch, ~55% ABV)",
+   "retail": "$150 (Food & Wine, Nov 2025)",
    "current": "$153.99",
    "url": "https://sbspirit.com/products/starlight-bourbon-japanese-mizunara-barl-750ml",
    "seller": "SB Spirit",
    "availability": "Available",
    "available": true,
-   "batch_note": "Starlight won this category two years running; the 2026 winner may be a later batch than the 2025 one.",
-   "notes": "SB Spirit (Hanover Park, Illinois) showed \"Starlight Mizunara Reserve Bourbon Whiskey\" in stock Dec 30; its shipping policy excludes MA, TN, UT and WV, not California. Liquor Basket also has it at $184.99. Starlight's separately named \"Mizunara Finished Bourbon\" is not treated as the same bottle.",
-   "source": "Tasting Alliance Top Shelf 2025 and 2026 results; The Whiskey Wash Nov 2026",
-   "markup": ""
+   "batch_note": "Annual small-batch release (cask strength varies by batch). Won Best Overall Bourbon in 2025 and Best Special Barrel-Finished Bourbon again in 2026; retailer listings rarely specify batch number.",
+   "notes": "Sold at retail as Starlight Mizunara Reserve Bourbon. SB Spirit (Hanover Park, IL) showed in stock Dec 31 and ships to California (excludes MA, TN, UT, WV). Starlight's separately named \"Mizunara Finished Bourbon\" is not the same bottle.",
+   "source": "Tasting Alliance Top Shelf 2025 Gala winners; Forbes Nov 25, 2025",
+   "markup": "",
+   "proof": "https://thetastingalliance.com/posts/celebrating-excellence-2025-top-shelf-awards-gala-winners-announced",
+   "proof2": "https://www.forbes.com/sites/hudsonlindenberger/2025/11/25/the-worlds-best-bourbon---according-to-the-2025-san-francisco-world-spirits-competition/"
   },
   {
-   "name": "Elijah Craig 15 Year Old Single Barrel Bourbon",
+   "name": "Elijah Craig 15-Year-Old Single Barrel Bourbon",
    "awards": [
     {
      "comp": "SFWSC",
@@ -1379,19 +1383,21 @@
     "2026"
    ],
    "size": "750ml · 54% ABV (108 proof)",
-   "retail": "$150 (suggested retail, Forbes Dec 2026)",
-   "current": "",
-   "url": "",
-   "seller": "",
-   "availability": "No seller found right now",
-   "available": false,
+   "retail": "$150 (Heaven Hill SRP, Food & Wine Dec 2026)",
+   "current": "$279.00",
+   "url": "https://dewinespot.co/products/elijah-craig-15-year-single-barrel-kentucky-straight-bourbon-whiskey",
+   "seller": "De Wine Spot",
+   "availability": "Available",
+   "available": true,
    "batch_note": "Single barrel; each barrel differs.",
-   "notes": "Sold out at Mission Trails, Ludwig's and Seelbach's on Dec 30; Flaviar shows $320.99-$374.99 (state-dependent), more than double retail.",
-   "source": "Tasting Alliance Top Shelf 2026 complete results",
-   "markup": ""
+   "notes": "Scored 99 points and also won Best Overall Single Barrel Bourbon at SFWSC 2026. De Wine Spot (Brooklyn, NY; established brick-and-mortar retailer) showed in stock Dec 31 and ships nationwide including California.",
+   "source": "Tasting Alliance Top Shelf 2026 complete results; Food & Wine Dec 2026",
+   "markup": "~1.9× retail",
+   "proof": "https://thetastingalliance.com/posts/top-shelf-2026-awards-gala-the-complete-results",
+   "proof2": "https://www.foodandwine.com/elijah-craig-15-year-single-barrel-wins-best-bourbon-at-top-shelf-awards-2026-12245854"
   },
   {
-   "name": "1792 12 Year Old Bourbon",
+   "name": "1792 12 Years Old Bourbon",
    "awards": [
     {
      "comp": "WWA",
@@ -1407,20 +1413,22 @@
    "years": [
     "2024"
    ],
-   "size": "",
-   "retail": "",
+   "size": "750ml · 48.3% ABV (96.6 proof)",
+   "retail": "$53 (suggested retail, Bourbon Benchmark)",
    "current": "$99.99",
    "url": "https://mainstreetliquor.com/products/1792-12-year-old-bourbon",
    "seller": "Main Street Liquor",
    "availability": "Available",
    "available": true,
    "batch_note": "",
-   "notes": "Main Street Liquor (Southern California warehouse; ships within the U.S.) showed it in stock Dec 30 (limit 1 per customer).",
-   "source": "Cocktails & Bars, WWA 2024 global winners",
-   "markup": ""
+   "notes": "Produced by Barton 1792 Distillery (Sazerac). Main Street Liquor (Southern California warehouse; ships within the U.S.) showed in stock Dec 31 (limit 1 per customer).",
+   "source": "Whisky Magazine Japan WWA 2024 final results; Drinks Digest Mar 21, 2024",
+   "markup": "~1.9× retail",
+   "proof": "https://whiskymag.jp/wm_award2024/",
+   "proof2": "https://drinksdigest.com/2024/03/21/the-worlds-best-whiskies-for-2024/"
   },
   {
-   "name": "Old Fitzgerald 2024 VVS Bourbon",
+   "name": "Old Fitzgerald Bottled-in-Bond 13-Year-Old 2024 VVS Bourbon (25th Anniversary Edition)",
    "awards": [
     {
      "comp": "WWA",
@@ -1436,17 +1444,19 @@
    "years": [
     "2025"
    ],
-   "size": "",
-   "retail": "",
-   "current": "",
-   "url": "",
-   "seller": "",
-   "availability": "No seller found right now",
-   "available": false,
-   "batch_note": "Annual VVS release; later years differ.",
-   "notes": "",
-   "source": "Master of Malt, WWA 2025 winners",
-   "markup": ""
+   "size": "750ml · 50% ABV (100 proof)",
+   "retail": "$229.99 (Heaven Hill SRP, Apr 2024)",
+   "current": "$1,949.99",
+   "url": "https://woodencork.com/products/old-fitzgerald-bourbon-bottled-in-bond-13-years-aged-100-proof-2024-gift-shop-release",
+   "seller": "Wooden Cork",
+   "availability": "Available",
+   "available": true,
+   "batch_note": "Third-ever Very Very Special (VVS) maroon-label release; distilled Sept 1999, emptied Mar 2013, bottled Feb 2024.",
+   "notes": "Allocated Kentucky-only distillery/retailer release celebrating Heaven Hill's 25th anniversary acquiring Bernheim Distillery, so secondary pricing is steep. Wooden Cork (San Diego, CA) showed in stock Dec 31 and ships in California.",
+   "source": "Whisky Magazine Japan WWA 2025 final results; Food & Wine Mar 2025; Heaven Hill Apr 2, 2024",
+   "markup": "~8.5× retail",
+   "proof": "https://whiskymag.jp/wm_award2025/",
+   "proof2": "https://www.foodandwine.com/old-fitzgerald-2024-vvs-worlds-best-bourbon-world-whiskies-awards-11693436"
   },
   {
    "name": "New Riff Bottled-in-Bond Kentucky Straight Bourbon",
@@ -1466,16 +1476,18 @@
     "2026"
    ],
    "size": "750ml · 50% ABV (100 proof)",
-   "retail": "$40 (Forbes, Dec 2026)",
+   "retail": "$40 (Forbes, Mar 2026)",
    "current": "$42.99",
    "url": "https://missiontrailswineandspirits.com/products/new-riff-bourbon",
    "seller": "Mission Trails Wine & Spirits",
    "availability": "Available",
    "available": true,
    "batch_note": "",
-   "notes": "",
-   "source": "Whisky Magazine Japan, WWA 2026 final results; Forbes Dec 29 2026",
-   "markup": ""
+   "notes": "New Riff's flagship 4-year-old, non-chill-filtered high-rye Bottled-in-Bond bourbon (also Best Kentucky Bourbon at WWA 2026). Mission Trails Wine & Spirits (San Diego, CA) showed the exact Bottled-in-Bond expression in stock Dec 31.",
+   "source": "New Riff Distilling official product page; Whisky Magazine Japan WWA 2026 final results; Forbes Mar 29, 2026",
+   "markup": "",
+   "proof": "https://newriffdistilling.com/spirits/new-riff-bottled-in-bond-bourbon/",
+   "proof2": "https://whiskymag.jp/wm_award2026/"
   }
  ],
  "awards_source": "bourbon-award-winners.md",
